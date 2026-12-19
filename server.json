@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/extra-market-pulse",
+  "title": "Extra Market Pulse \u2014 Live Perps Funding Arb, Options IV & CVE OSINT",
+  "description": "Live Hyperliquid/OKX perps funding arb, Deribit options IV, domain readiness & OSV CVE OSINT.",
+  "version": "1.1.0",
+  "websiteUrl": "https://extra-market-pulse.extra-toolforge-4fba.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extra-market-pulse.extra-toolforge-4fba.workers.dev/mcp"
+    }
+  ]
+}
